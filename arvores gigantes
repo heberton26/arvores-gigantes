@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seminário de Árvores Gigantes</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+    }
+    header {
+      background: #2e7d32;
+      color: #fff;
+      padding: 2rem;
+      text-align: center;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #1b5e20;
+    }
+    nav a {
+      color: #fff;
+      padding: 1rem;
+      text-decoration: none;
+    }
+    nav a:hover {
+      background: #388e3c;
+    }
+    section {
+      padding: 2rem;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h2 {
+      color: #2e7d32;
+    }
+    .palestrantes {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+    }
+    .card {
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      padding: 1rem;
+      text-align: center;
+      background: #f9f9f9;
+    }
+    .card img {
+      width: 100px;
+      height: 100px;
+      object-fit: cover;
+      border-radius: 50%;
+    }
+    footer {
+      background: #1b5e20;
+      color: #fff;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Seminário de Árvores Gigantes</h1>
+    <p>Preservando a natureza, valorizando a vida</p>
+    <p><strong>Data:</strong> 15 de Outubro de 2025 | <strong>Local:</strong> Belém - PA</p>
+  </header>
+
+  <nav>
+    <a href="#sobre">Sobre</a>
+    <a href="#programacao">Programação</a>
+    <a href="#palestrantes">Palestrantes</a>
+    <a href="#inscricoes">Inscrições</a>
+    <a href="#galeria">Galeria</a>
+    <a href="#contato">Contato</a>
+  </nav>
+
+  <section id="sobre">
+    <h2>Sobre o Seminário</h2>
+    <p>O Seminário de Árvores Gigantes reúne especialistas, pesquisadores e admiradores da natureza para discutir a importância da preservação das árvores centenárias e gigantes do Brasil. O evento busca compartilhar conhecimentos científicos, experiências de campo e estratégias de conservação.</p>
+  </section>
+
+  <section id="programacao">
+    <h2>Programação</h2>
+    <ul>
+      <li><strong>09:00</strong> – Abertura oficial</li>
+      <li><strong>10:00</strong> – Palestra: “As árvores gigantes da Amazônia”</li>
+      <li><strong>12:00</strong> – Intervalo para almoço</li>
+      <li><strong>14:00</strong> – Mesa redonda: Conservação e desafios</li>
+      <li><strong>16:00</strong> – Oficina prática: Identificação de espécies</li>
+      <li><strong>18:00</strong> – Encerramento</li>
+    </ul>
+  </section>
+
+  <section id="palestrantes">
+    <h2>Palestrantes</h2>
+    <div class="palestrantes">
+      <div class="card">
+        <img src="https://via.placeholder.com/100" alt="Palestrante 1">
+        <h3>Dr. João Silva</h3>
+        <p>Especialista em ecologia florestal</p>
+      </div>
+      <div class="card">
+        <img src="https://via.placeholder.com/100" alt="Palestrante 2">
+        <h3>Profa. Maria Oliveira</h3>
+        <p>Bióloga pesquisadora da Amazônia</p>
+      </div>
+      <div class="card">
+        <img src="https://via.placeholder.com/100" alt="Palestrante 3">
+        <h3>Eng. Carlos Mendes</h3>
+        <p>Engenheiro florestal e consultor</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="inscricoes">
+    <h2>Inscrições</h2>
+    <p>Participe do nosso seminário! Clique no botão abaixo para se inscrever.</p>
+    <a href="https://forms.gle/" target="_blank" style="background:#2e7d32;color:#fff;padding:10px 20px;border-radius:5px;text-decoration:none;">Inscreva-se aqui</a>
+  </section>
+
+  <section id="galeria">
+    <h2>Galeria</h2>
+    <p>Algumas imagens de árvores gigantes do Brasil:</p>
+    <img src="https://via.placeholder.com/300x200" alt="Árvore gigante 1">
+    <img src="https://via.placeholder.com/300x200" alt="Árvore gigante 2">
+    <img src="https://via.placeholder.com/300x200" alt="Árvore gigante 3">
+  </section>
+
+  <section id="contato">
+    <h2>Contato</h2>
+    <p>Email: contato@seminarioarvores.com.br</p>
+    <p>Telefone: (91) 99999-9999</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Seminário de Árvores Gigantes. Todos os direitos reservados.</p>
+  </footer>
+</body>
+</html>
